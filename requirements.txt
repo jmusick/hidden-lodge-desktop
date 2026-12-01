@@ -1,6 +1,6 @@
 # Runtime
 httpx>=0.28.1,<1        # HTTP client for website API calls
-watchdog>=7.0.0,<8      # File system monitoring for WoW SavedVariables
+watchdog>=7.1.1,<8      # File system monitoring for WoW SavedVariables
 python-dotenv>=1.2.4,<2 # .env config loading
 slpp>=1.2.3,<2          # Lua table decoding for RCLootCouncil loot history
 
